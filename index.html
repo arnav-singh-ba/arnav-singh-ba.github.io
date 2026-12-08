@@ -1,67 +1,518 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101b2b">
-<meta name="description" content="Arnav Singh — Business Analyst across BFSI lending, collections and recovery, with independently built digital website projects.">
-<meta property="og:title" content="Arnav Singh | Business Analyst">
-<meta property="og:description" content="Business Analysis · BFSI · Digital Products · Website Projects">
 <title>Arnav Singh | Business Analyst</title>
+<meta name="claude:search" content="A personal portfolio website for a Business Analyst in lending and collections. Visitors see an animated field of loan-account dots that react to the cursor, read a quick summary, click through an interactive loan collections lifecycle to see the work done at each stage, view a sample user story, a career timeline and contact details. Deep green and white design with coral highlights, like a bank's product page.">
+<meta name="description" content="Arnav Singh, Business Analyst for BFSI lending and collections in Pune. Four years testing FinnOne Neo Collections, now writing BRDs and delivering collections upgrades at Bajaj Auto Credit.">
+<meta property="og:title" content="Arnav Singh | Business Analyst">
+<meta property="og:description" content="Business Analyst for lending and collections. Requirements written by someone who spent four years testing them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#101b2b;--ink:#172235;--muted:#68768a;--teal:#20998e;--mint:#80d8ce;--paper:#f4f7fa;--line:#e2e8ef;--white:#fff;--shadow:0 16px 42px #15243b12}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
-.hero{background:var(--navy);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:600px;height:600px;border:1px solid #ffffff16;border-radius:50%;right:-180px;top:-280px;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05;pointer-events:none}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.brand{height:38px;width:38px;display:grid;place-items:center;border:1px solid #ffffff40;border-radius:10px;font-weight:900;letter-spacing:-.06em;color:var(--mint)}.navlinks{display:flex;gap:25px;color:#c5d0dc;font-size:13px}.navlinks a:hover{color:#fff}
-.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:58px;align-items:center;padding:62px 0 78px}.eyebrow,.kicker{font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
-.hero h1{font-size:clamp(54px,7.5vw,84px);line-height:1.02;letter-spacing:-.065em;margin:18px 0 15px;font-weight:850}.hero h1 span{color:var(--mint)}
-.role{font-size:16px;font-weight:750;color:#d5e0e9;margin-bottom:17px}.lead{font-size:16px;color:#c1ccd8;max-width:680px}
-.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid #ffffff45;border-radius:7px;font-size:13px;font-weight:800;transition:.18s}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.btn:hover{transform:translateY(-1px)}
-.profile{background:#ffffff0b;border:1px solid #ffffff24;border-radius:17px;padding:17px}.portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:11px;margin-bottom:17px}.small{font-size:10px;color:#aab8c7;letter-spacing:.14em;text-transform:uppercase}.profile strong{display:block;font-size:14px;margin:3px 0 13px}.profile p{font-size:12px;color:#c3cfdb;margin:0}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:-27px;position:relative;z-index:2}.stat{background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px;box-shadow:var(--shadow)}.stat b{display:block;color:#168278;font-size:26px;letter-spacing:-.05em}.stat span{font-size:12px;color:var(--muted)}
-section{padding:78px 0}.alt{background:#edf2f6}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:29px}.section-head h2{font-size:34px;line-height:1.12;letter-spacing:-.05em;margin:8px 0 0}.section-head p{max-width:470px;color:var(--muted);font-size:14px;margin:0}.kicker{color:var(--teal)}
-.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px}.about-copy{color:#4b596b}.about-copy p{margin:0 0 14px}.focus,.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:23px}.focus h3,.card h3{font-size:16px;margin:0 0 14px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{background:#edf5f4;color:#276e67;border-radius:5px;padding:6px 9px;font-size:11px;font-weight:750}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card .num{font-size:10px;color:var(--teal);font-weight:900;letter-spacing:.15em}.card h3{margin:9px 0}.card p{font-size:13px;color:var(--muted);margin:0}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:275px}.project .num{font-size:10px;color:var(--teal);font-weight:900;letter-spacing:.15em;text-transform:uppercase}.project h3{font-size:23px;line-height:1.15;letter-spacing:-.04em;margin:12px 0 4px}.project .sub{font-size:13px;font-weight:800;color:#43877f;margin-bottom:12px}.project p{font-size:14px;color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto;margin-bottom:17px}.project a{align-self:flex-start;color:#147d73;font-size:13px;font-weight:850;border-bottom:1px solid #9acfc8;padding-bottom:3px}.project.wide{grid-column:1/-1;min-height:unset}
-.jobs{display:grid;gap:15px}.job{display:grid;grid-template-columns:190px 1fr;gap:25px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:25px}.date{font-size:11px;color:var(--teal);font-weight:900}.job h3{margin:0;font-size:18px}.job .roleline{font-size:13px;color:var(--muted);margin:4px 0 12px}.job ul{margin:0;padding-left:18px;color:#4d5b6c;font-size:13px}.job li{margin:6px 0}.note{font-size:12px;color:#47645f;background:#edf5f3;border-left:3px solid var(--teal);padding:12px 15px;margin-top:13px}
-.credentials{display:grid;grid-template-columns:1fr 1fr;gap:15px}.credential{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}.credential h3{font-size:15px;margin:0 0 10px}.credential p{font-size:13px;color:var(--muted);margin:7px 0}
-.contact{background:var(--navy);color:#fff}.contact .section-head p{color:#bac6d3}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.contact-box{border:1px solid #ffffff24;border-radius:12px;padding:23px}.contact-box h3{margin:0 0 10px}.contact-box p,.contact-box a{font-size:14px;color:#c5d0dc}.contact-box a{display:block;margin:9px 0}.contact-box a:hover{color:var(--mint)}.footer{display:flex;justify-content:space-between;gap:15px;padding:24px 0 0;color:#aab7c5;font-size:11px}
-@media(max-width:760px){.navlinks{gap:12px;font-size:11px}.navlinks a:nth-child(2){display:none}.hero-inner{grid-template-columns:1fr;gap:28px;padding:50px 0 62px}.profile{max-width:310px}.stats{grid-template-columns:repeat(2,1fr)}section{padding:60px 0}.section-head{display:block}.section-head p{margin-top:12px}.about-grid,.contact-grid,.credentials{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}}
-@media(max-width:480px){.wrap{width:calc(100% - 30px)}.hero h1{font-size:52px}.grid3,.projects{grid-template-columns:1fr}.project.wide{grid-column:auto}.stat{padding:14px}.stat b{font-size:23px}.section-head h2{font-size:29px}}
+/* VOICE: confident, plain, recruiter-friendly; a BA who explains things clearly.
+   IDEA: the page behaves like a loan's journey through collections, from due date to recovery.
+   PICTURE: an interactive DPD lifecycle track that turns from green to coral, with his work pinned to each stage.
+   COLOUR and TYPE: deep green #00463c, lime-white #e6f5c8, coral #ff6f59 for overdue; Inter Tight 700 + Inter.
+   LAYOUT: green hero with photo and account card, ruled figure row, white bands below, green contact band at the end. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1714);--alt:light-dark(#f3f7f1,#11201c);--ink:light-dark(#10211d,#e8efe9);--mute:light-dark(#4d5f5a,#9db1aa);--line:light-dark(#d9e3dd,#23382f);--green:#00463c;--deep:light-dark(#00463c,#062b25);--lime:#e6f5c8;--coral:#ff6f59;--amber:#f2b84b;--link:light-dark(#00695a,#9fe0c8);--card:light-dark(#ffffff,#132420)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:20px;line-height:1.25}
+p{margin:0}a{color:var(--link)}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:18px;max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px/1 Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="hero" id="top"><div class="wrap">
-<nav class="nav"><a class="brand" href="#top" aria-label="Home">AS</a><div class="navlinks"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
-<div class="hero-inner">
-<div><div class="eyebrow">Business Analyst · BFSI · Digital Product Builder</div>
-<h1>Arnav <span>Singh</span></h1>
-<div class="role">Business Analyst · Lending, Collections & Recovery</div>
-<p class="lead">I turn business needs into clear requirements, reliable releases and practical digital experiences. With 4+ years across BFSI lending, collections and recovery, I bring together business analysis, testing discipline and independently built website and product projects.</p>
-<div class="actions"><a class="btn primary" href="#contact">Let's connect ↗</a><a class="btn" href="assets/Arnav-Singh-Resume.pdf" target="_blank" rel="noopener">View résumé ↓</a><a class="btn" href="#projects">Explore projects ↓</a></div></div>
-<aside class="profile"><img class="portrait" src="assets/arnav-singh.jpg" alt="Professional portrait" fetchpriority="high"><div class="small">Based in</div><strong>Pune, India</strong><div class="small">Professional focus</div><strong>Business Analysis · Product Delivery</strong><p>BFSI · Lending · Collections · Digital Projects</p></aside>
-</div></div></header>
-<main>
-<div class="wrap"><div class="stats"><div class="stat"><b>10,000+</b><span>Test cases executed</span></div><div class="stat"><b>1,400+</b><span>UAT & production defects raised</span></div><div class="stat"><b>10+</b><span>BRDs implemented</span></div><div class="stat"><b>3</b><span>Major collections upgrades delivered</span></div></div></div>
-<section id="about"><div class="wrap"><div class="section-head"><div><div class="kicker">01 / About</div><h2>Business context.<br>Delivery discipline.</h2></div><p>A practical blend of business analysis and hands-on testing experience, grounded in lending and collections.</p></div><div class="about-grid"><div class="about-copy"><p>I work as a Business Analyst at Bajaj Auto Credit Limited, supporting collections changes across the Indus collections platform and Pennant LMS. My work spans requirement discussions, BRDs and functional specifications, user stories, UAT scenarios, change requests and coordination with business and vendor teams.</p><p>Before moving into business analysis, I spent over three years testing the FinnOne Neo Collections product for banking clients. That experience shaped how I approach requirements: make them clear, traceable and testable early, so fewer gaps reach UAT.</p></div><div class="focus"><h3>Domain & platform exposure</h3><div class="tags"><span>FinnOne Neo Collections</span><span>Indus</span><span>Pennant LMS</span><span>Collections & Recovery</span><span>Repossession</span><span>Settlement</span><span>Legal Recovery</span><span>Loan Lifecycle</span></div></div></div></div></section>
-<section class="alt" id="expertise"><div class="wrap"><div class="section-head"><div><div class="kicker">02 / Expertise</div><h2>What I bring to a team.</h2></div><p>From understanding the business problem to validating the delivered change, with a focus on clarity and collaboration.</p></div><div class="grid3">
-<article class="card"><div class="num">01 — ANALYSIS</div><h3>Business Analysis</h3><p>Requirement elicitation, stakeholder management, BRD / FRD, functional specifications, user stories, acceptance criteria, gap analysis, AS-IS / TO-BE flows and change requests.</p></article>
-<article class="card"><div class="num">02 — QUALITY</div><h3>Testing & UAT</h3><p>Test scenarios and cases, functional, regression, SIT and UAT testing, defect lifecycle management, requirement reviews and UAT sign-off support.</p></article>
-<article class="card"><div class="num">03 — DOMAIN</div><h3>Lending & Collections</h3><p>Collections and recovery lifecycle, delinquency / DPD buckets, repossession, settlement, legal recovery and loan lifecycle processes.</p></article>
-<article class="card"><div class="num">04 — TOOLS</div><h3>Platforms & Tools</h3><p>FinnOne Neo Collections, Indus, Pennant LMS, SQL, JIRA, Confluence and Microsoft Excel.</p></article>
-<article class="card"><div class="num">05 — DELIVERY</div><h3>Ways of Working</h3><p>Agile / Scrum, SDLC, STLC, cross-functional coordination, vendor discussions and release validation.</p></article>
-<article class="card"><div class="num">06 — INITIATIVE</div><h3>Digital Product Building</h3><p>Independently building and maintaining web experiences, from organising information to presenting clear user journeys.</p></article>
-</div></div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><div><div class="kicker">03 / Selected work</div><h2>Ideas turned into<br>live digital experiences.</h2></div><p>Independent projects alongside my professional Business Analyst career.</p></div><div class="projects">
-<article class="project"><div class="num">01 / Independent digital product</div><h3>SevGoCiti</h3><div class="sub">Trusted Local Services Platform</div><p>My own local-services digital product and website. Built to present the service concept online and give visitors a clear starting point to explore the platform.</p><div class="tags"><span>Product initiative</span><span>Website build</span><span>User experience</span></div><a href="https://sevgociti.com/" target="_blank" rel="noopener">Visit SevGoCiti ↗</a></article>
-<article class="project"><div class="num">02 / Website project</div><h3>M.S. Convent Higher Secondary School</h3><div class="sub">School Website & Digital Presence</div><p>Built the school's web presence to organise information for parents and visitors, including academics, facilities, gallery, achievements, events, admissions and contact details.</p><div class="tags"><span>Website build</span><span>Information architecture</span><span>Content structure</span></div><a href="https://msconventschool.com/" target="_blank" rel="noopener">Visit school website ↗</a></article>
-<article class="project wide"><div class="num">03 / Professional case study · Details kept high-level</div><h3>BFSI Lending & Collections Change Delivery</h3><div class="sub">Business Analysis · Requirements · UAT · Release Coordination</div><p>Professional delivery experience translating business requests into BRDs, functional requirements, user stories, acceptance criteria and UAT scenarios. Includes coordination between business stakeholders, technology and vendor teams, with testing and release validation.</p><div class="tags"><span>10+ BRDs</span><span>UAT planning</span><span>Stakeholder alignment</span><span>Change delivery</span></div></article>
-</div></div></section>
-<section class="alt" id="experience"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Experience</div><h2>Experience that connects<br>requirements to outcomes.</h2></div><p>Selected responsibilities and delivery highlights from my professional journey.</p></div><div class="jobs">
-<article class="job"><div><div class="date">JUL 2026 — PRESENT</div><div style="font-size:12px;color:var(--muted);margin-top:5px">Pune, India</div></div><div><h3>Bajaj Auto Credit Limited</h3><div class="roleline">Business Analyst · Payroll: BitsFlow Technologies Pvt. Ltd.</div><ul><li>Authored and implemented 10+ BRDs and functional specifications for collections changes across Indus and Pennant LMS.</li><li>Delivered three major collections upgrades end to end: collections mobile application, repossession workflow and settlement workflow.</li><li>Coordinate between collections business stakeholders and the Indus vendor; facilitate requirements, manage change requests and track delivery.</li><li>Write user stories and acceptance criteria, prepare UAT scenarios and validate fixes before production release.</li><li>Support legal-recovery processes and contribute to an AI-based sentiment-analysis initiative.</li></ul></div></article>
-<article class="job"><div><div class="date">FEB 2022 — JUL 2026</div><div style="font-size:12px;color:var(--muted);margin-top:5px">Hyderabad · Noida</div></div><div><h3>Nucleus Software Exports Limited</h3><div class="roleline">FinnOne Neo Collections · Clients: ICICI Bank (2023–2026), MB Bank (2022–2023)</div><ul><li>Executed 10,000+ test cases and raised 1,400+ UAT and production defects across FinnOne Neo Collections.</li><li>Designed test scenarios and cases from BRDs, FRDs and user stories across the collections lifecycle.</li><li>Ran functional, regression, SIT and UAT cycles; worked with business users through UAT sign-off.</li><li>Managed defects in JIRA, including logging, triage, retesting and closure; used SQL to validate backend data and migrated records.</li><li>Progressed through Intern, Test Engineer and Senior Test Engineer roles.</li></ul><div class="note">Earlier assignments included core banking implementation testing for MB Bank and on-site FinnOne Neo Collections implementation and data-migration testing for ICICI Bank.</div></div></article>
-</div></div></section>
-<section id="education"><div class="wrap"><div class="section-head"><div><div class="kicker">05 / Education & credentials</div><h2>Learning & qualifications.</h2></div></div><div class="credentials"><div class="credential"><h3>Education</h3><p><strong>B.Tech, Computer Science & Engineering</strong><br>Dr. A.P.J. Abdul Kalam Technical University · 2019–2022</p><p><strong>Diploma, Mechanical Engineering</strong><br>Board of Technical Education, Uttar Pradesh · 2016–2018</p></div><div class="credential"><h3>Certifications</h3><p>ISTQB Certified Tester</p><p>AWS Certified Cloud Practitioner</p><p>Advanced Test Automation (Playwright / Selenium) — course certificate</p></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div><div class="kicker">06 / Contact</div><h2>Let's discuss what's next.</h2></div><p>Open to connecting with recruiters and hiring teams across business analysis, BFSI technology, lending, collections and digital product work.</p></div><div class="contact-grid"><div class="contact-box"><h3>Get in touch</h3><a href="mailto:arnavsingh.s@yahoo.com">arnavsingh.s@yahoo.com ↗</a><a href="tel:+917380557828">+91 73805 57828</a><a href="https://www.linkedin.com/in/arnav--singh" target="_blank" rel="noopener">LinkedIn profile ↗</a></div><div class="contact-box"><h3>Résumé</h3><p>Download my résumé for a concise overview of my experience, skills and qualifications.</p><a class="btn primary" href="assets/Arnav-Singh-Resume.pdf" download>Download résumé ↓</a></div></div><footer class="footer"><span>Business Analyst Portfolio · Pune, India</span><a href="#top">Back to top ↑</a></footer></div></section>
-</main>
-</body></html>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--green) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(230,245,200,.12)}
+.nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:calc(1240px + 10vw)}
+.mark{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 17px "Inter Tight",sans-serif}
+.mark i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--lime);color:var(--green);font-style:normal;font-size:15px}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{display:block;padding:10px 12px;color:rgba(255,255,255,.82);text-decoration:none;font-size:15px;border-radius:8px}
+.nav ul a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav .btn{background:var(--lime);color:var(--green);min-height:40px;padding:0 16px}
+@media(max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top"><i>AS</i>Arnav Singh</a>
+    <ul>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#lifecycle">Collections</a></li>
+      <li><a href="#method">How I work</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="https://arnav-singh-ba.github.io/assets/Arnav-Singh-Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% 40%;height:120%;background:radial-gradient(closest-side,rgba(230,245,200,.13),transparent 70%);pointer-events:none}
+.hero::after,.contact::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgba(230,245,200,.10),transparent 70%);transition:opacity .4s}
+.sky{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.hero>*:not(.sky),.contact>*:not(.sky){position:relative;z-index:1}
+.hint{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:rgba(255,255,255,.66);max-width:46ch;line-height:1.45}
+.hint i{flex:none;display:flex;gap:4px}.hint i b{width:8px;height:8px;border-radius:50%}
+.portrait img{transition:transform .5s cubic-bezier(.2,.7,.2,1);transform:perspective(900px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(230,245,200,.1);color:var(--lime);font-size:14px;font-weight:500}
+.avail b{width:9px;height:9px;border-radius:50%;background:#9be37a;box-shadow:0 0 0 4px rgba(155,227,122,.2);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(155,227,122,0)}}
+.hero h1{font-size:clamp(48px,7.4vw,92px);line-height:.98;margin-top:22px;letter-spacing:-.03em}
+.hero .role{font:600 clamp(19px,2.2vw,24px)/1.3 "Inter Tight",sans-serif;color:var(--lime);margin-top:16px}
+.hero .pitch{font-size:clamp(17px,1.6vw,19px);color:rgba(255,255,255,.84);max-width:56ch;margin-top:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn.solid{background:var(--coral);color:#2a0d07}.btn.ghost{border-color:rgba(230,245,200,.45);color:#fff}
+.portrait{position:relative;justify-self:end;width:min(100%,400px)}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:28px 28px 28px 120px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.acct{position:absolute;left:-14%;bottom:8%;width:min(270px,78%);background:#fff;color:#10211d;border-radius:18px;padding:16px 18px;box-shadow:0 24px 48px -16px rgba(0,0,0,.5);font-size:14px}
+.acct small{display:block;color:#5c6e68;font-size:13px}
+.acct strong{display:block;font:700 17px/1.25 "Inter Tight",sans-serif;margin:2px 0 10px}
+.acct .chips{display:flex;flex-wrap:wrap;gap:6px}
+.acct .chips span{background:#eef6e4;color:#00463c;padding:4px 9px;border-radius:999px;font-size:13px;font-weight:500}
+.figs{position:relative;max-width:1240px;margin:clamp(48px,6vw,80px) auto 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid rgba(230,245,200,.2)}
+.figs div{padding:24px 18px 32px 0}
+.figs div+div{padding-left:18px;border-left:1px solid rgba(230,245,200,.2)}
+.figs b{display:block;font:700 clamp(30px,3.4vw,44px)/1 "Inter Tight",sans-serif;color:var(--lime);white-space:nowrap}
+.figs span{display:block;margin-top:8px;color:rgba(255,255,255,.75);font-size:14px;line-height:1.4}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.portrait{justify-self:center;max-width:300px}.acct{left:-6%}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div,.figs div+div{padding:20px 14px 20px 0;border-left:0;border-bottom:1px solid rgba(230,245,200,.2)}.figs div:nth-child(even){padding-left:14px;border-left:1px solid rgba(230,245,200,.2)}.figs div:last-child{grid-column:1/-1;border-bottom:0}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="avail"><b></b>Open to Business Analyst roles in BFSI</span>
+      <h1>Arnav Singh</h1>
+      <p class="role">Business Analyst for lending and collections</p>
+      <p class="pitch">I spent four years testing collections software for banks before I started writing its requirements. That's why my BRDs are built to be tested: clear, traceable, and with fewer gaps left for UAT to find.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="https://arnav-singh-ba.github.io/assets/Arnav-Singh-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+        <a class="btn ghost" href="#lifecycle">See my collections work</a>
+      </div>
+      <p class="hint"><i aria-hidden="true"><b style="background:#9be37a"></b><b style="background:#f2b84b"></b><b style="background:#ff6f59"></b></i>Each dot is a loan account, turning from green to coral as it ages toward overdue. Move your cursor or tap anywhere to bring them back on track.</p>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <img src="assets/arnav-singh.jpg" alt="Portrait of Arnav Singh" width="640" height="800">
+      <div class="acct">
+        <small>Currently</small>
+        <strong>Business Analyst, Bajaj Auto Credit Limited</strong>
+        <div class="chips"><span>Pune</span><span>Indus</span><span>Pennant LMS</span></div>
+      </div>
+    </figure>
+  </div>
+  <div class="figs">
+    <div><b>4+ yrs</b><span>in BFSI lending and collections</span></div>
+    <div><b>10,000+</b><span>test cases executed</span></div>
+    <div><b>1,400+</b><span>UAT and production defects raised</span></div>
+    <div><b>10+</b><span>BRDs implemented</span></div>
+    <div><b>3</b><span>major collections upgrades delivered</span></div>
+  </div>
+</header>
+
+<style>
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:40px}
+.sum div{border-top:3px solid var(--green);padding-top:18px}
+:root[data-theme=dark] .sum div{border-color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sum div{border-color:var(--lime)}}
+.sum h3{margin-bottom:10px}.sum p{color:var(--mute)}
+.sum ul{margin:0;padding-left:18px;color:var(--mute)}.sum li+li{margin-top:4px}
+@media(max-width:800px){.sum{grid-template-columns:1fr}}
+</style>
+<section class="band" id="summary">
+  <div class="wrap">
+    <h2>The 30-second version</h2>
+    <p class="lede">If you're hiring, this is what you need to know before reading anything else.</p>
+    <div class="sum">
+      <div>
+        <h3>What I do</h3>
+        <p>I turn collections business requests into BRDs, functional specs, user stories and UAT scenarios, then stay with the change until it's validated in production.</p>
+      </div>
+      <div>
+        <h3>Where I've done it</h3>
+        <ul>
+          <li><strong>Bajaj Auto Credit</strong>: BA on the Indus collections platform and Pennant LMS</li>
+          <li><strong>Nucleus Software</strong>: tested FinnOne Neo Collections for ICICI Bank and MB Bank</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Why it matters to you</h3>
+        <p>You get a BA who knows the collections domain end to end and thinks like QA. Requirements arrive with acceptance criteria, edge cases and test scenarios already worked out.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lc{background:var(--alt)}
+.track{display:flex;gap:6px;margin-top:40px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.stage{flex:1 0 150px;scroll-snap-align:start;text-align:left;border:0;cursor:pointer;background:var(--card);color:var(--ink);border-radius:14px;padding:16px 16px 18px;font:inherit;position:relative;box-shadow:inset 0 0 0 1px var(--line);transition:transform .15s,box-shadow .15s}
+.stage::before{content:"";display:block;height:6px;border-radius:3px;background:var(--c);margin-bottom:14px}
+.stage small{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.stage b{display:block;font:700 17px/1.25 "Inter Tight",sans-serif;margin-top:2px}
+.stage em{display:inline-block;margin-top:10px;font-style:normal;font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:999px;background:color-mix(in srgb,var(--c) 22%,transparent)}
+.stage:hover{transform:translateY(-2px)}
+.stage[aria-selected=true]{box-shadow:inset 0 0 0 2px var(--c),0 14px 30px -18px rgba(0,0,0,.45);transform:translateY(-3px)}
+.panel{margin-top:18px;background:var(--card);border-radius:20px;box-shadow:inset 0 0 0 1px var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);overflow:hidden}
+.panel>div{padding:clamp(22px,3vw,36px)}
+.panel .what{border-right:1px solid var(--line)}
+.panel h3{font-size:22px;margin-bottom:10px}
+.panel .k{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:8px}
+.panel p{color:var(--mute)}
+.panel ul{margin:0;padding:0;list-style:none}
+.panel li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.panel li:last-child{border-bottom:0}
+.tag{align-self:start;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tag.d{background:#e6f5c8;color:#00463c}.tag.t{background:#ffe2dc;color:#8a2414}.tag.k{background:light-dark(#e9eef0,#24323a);color:light-dark(#36474f,#c6d3da)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:14px;color:var(--mute)}
+.legend span{display:inline-flex;gap:8px;align-items:center}.legend i{font-style:normal}
+@media(max-width:800px){.panel{grid-template-columns:1fr}.panel .what{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="band lc" id="lifecycle">
+  <div class="wrap">
+    <h2>Where I fit in the collections lifecycle</h2>
+    <p class="lede">A loan moves from a missed EMI to recovery in stages. Pick a stage to see what happens there and what I've built or tested for it.</p>
+    <div class="track" role="tablist" aria-label="Collections stages" id="track"></div>
+    <div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+    <div class="legend">
+      <span><i class="tag d">Delivered</i> as BA at Bajaj Auto Credit</span>
+      <span><i class="tag t">Tested</i> at Nucleus Software on FinnOne Neo</span>
+      <span><i class="tag k">Domain</i> working knowledge</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.method{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);margin-top:44px;align-items:start}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding-bottom:26px;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--lime);font:700 17px "Inter Tight",sans-serif;position:relative;z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}
+.steps h3{font-size:18px;margin:9px 0 4px}.steps p{color:var(--mute);font-size:15.5px}
+.story{background:var(--card);border-radius:20px;box-shadow:inset 0 0 0 1px var(--line),0 30px 60px -40px rgba(0,40,30,.5);overflow:hidden;position:sticky;top:96px}
+.story header{background:var(--green);color:#fff;padding:16px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.story header b{font:600 15px "Inter Tight",sans-serif}
+.story header span{font-size:13px;color:var(--lime)}
+.story .body{padding:22px}
+.story .as{font-size:17px;line-height:1.55}
+.story .as strong{color:var(--link)}
+.story h4{margin:20px 0 8px;font-size:14px;color:var(--mute);font-weight:600}
+.ac{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.ac li{background:var(--alt);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.5}
+.ac li b{color:var(--link);font-weight:600}
+.story .note{font-size:13px;color:var(--mute);margin-top:16px}
+@media(max-width:900px){.method{grid-template-columns:1fr}.story{position:static}}
+</style>
+<section class="band" id="method">
+  <div class="wrap">
+    <h2>How I take a change from request to release</h2>
+    <p class="lede">The same five steps for every change request, whether it's a small BAU fix or a full workflow upgrade.</p>
+    <div class="method">
+      <ol class="steps">
+        <li><div><h3>Understand the problem</h3><p>Requirement discussions with the collections business, AS-IS and TO-BE flows, and gap analysis before anything gets written.</p></div></li>
+        <li><div><h3>Write it down so it can be built</h3><p>BRDs, functional specifications and user stories, each with acceptance criteria a developer and a tester can both check against.</p></div></li>
+        <li><div><h3>Align business and vendor</h3><p>Walk the platform vendor through the requirement, manage change requests and track delivery status in daily scrum calls.</p></div></li>
+        <li><div><h3>Prove it works</h3><p>Prepare UAT scenarios from the acceptance criteria, run them with business users and drive defects through to closure.</p></div></li>
+        <li><div><h3>Release and confirm</h3><p>Support UAT sign-off, validate the fix before production release and check it behaves the same once it's live.</p></div></li>
+      </ol>
+      <article class="story" aria-label="Sample user story">
+        <header><b>User story · Settlement approval</b><span>Illustrative sample</span></header>
+        <div class="body">
+          <p class="as">As a <strong>collections manager</strong>, I want settlement offers above my approval limit sent to the next approver, so that every waiver stays within delegated authority.</p>
+          <h4>Acceptance criteria</h4>
+          <ul class="ac">
+            <li><b>Given</b> an offer within my limit, <b>when</b> I approve it, <b>then</b> the settlement letter is generated and the case status moves to "Settlement approved".</li>
+            <li><b>Given</b> an offer above my limit, <b>when</b> I submit it, <b>then</b> it is routed to the next level in the approval matrix and I can no longer edit it.</li>
+            <li><b>Given</b> a pending offer, <b>when</b> the borrower pays the agreed amount, <b>then</b> the loan is closed as settled and the waiver amount is recorded.</li>
+          </ul>
+          <p class="note">A generic example of how I write stories and criteria. It isn't taken from any client document.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.career{background:var(--alt)}
+.span{margin-top:40px;position:relative;height:74px}
+.span .bar{position:absolute;top:22px;height:30px;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden}
+.span .yrs{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.span .lbl{position:absolute;top:0;font-size:13px;color:var(--mute);white-space:nowrap}
+.jobs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:28px}
+.job{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,32px);box-shadow:inset 0 0 0 1px var(--line)}
+.job .when{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.job h3{font-size:24px;margin-top:10px}
+.job .ttl{font-weight:600;margin-top:4px}.job .sub{font-size:14px;color:var(--mute);margin-top:2px}
+.job ul{margin:18px 0 0;padding-left:18px}.job li{margin-top:8px;color:var(--mute)}.job li strong{color:var(--ink)}
+.prog{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.prog span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--alt);font-weight:500}
+@media(max-width:900px){.jobs{grid-template-columns:1fr}}
+@media(max-width:560px){.span{display:none}}
+</style>
+<section class="band career" id="career">
+  <div class="wrap">
+    <h2>From finding defects to preventing them</h2>
+    <p class="lede">Four years on the testing side of FinnOne Neo Collections, then a move into business analysis on the platforms a lender runs its collections on.</p>
+    <div class="span" aria-hidden="true">
+      <span class="lbl" style="left:2%">Intern to Senior Test Engineer</span>
+      <span class="lbl" style="left:89%;transform:translateX(-30%)">Business Analyst</span>
+      <div class="bar" style="left:2%;width:28%;background:#cfe3d9;color:#00463c">MB Bank</div>
+      <div class="bar" style="left:30.5%;width:58%;background:#00695a;color:#fff">ICICI Bank · FinnOne Neo Collections</div>
+      <div class="bar" style="left:89%;width:11%;background:var(--coral);color:#2a0d07">Bajaj</div>
+      <div class="yrs"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+    </div>
+    <div class="jobs">
+      <article class="job">
+        <div class="when"><span>Jul 2026 to present</span><span>Pune</span></div>
+        <h3>Bajaj Auto Credit Limited</h3>
+        <p class="ttl">Business Analyst</p>
+        <p class="sub">Payroll: BitsFlow Technologies Pvt. Ltd.</p>
+        <ul>
+          <li>Authored and implemented <strong>10+ BRDs</strong> and functional specifications for collections changes on Indus and Pennant LMS.</li>
+          <li>Delivered <strong>three major upgrades</strong> end to end: the collections mobile application, the repossession workflow and the settlement workflow.</li>
+          <li>Act as the link between the collections business and the Indus vendor: run requirement sessions, manage change requests and track delivery.</li>
+          <li>Write user stories and acceptance criteria, prepare UAT scenarios and validate fixes before production release.</li>
+          <li>Support legal recovery processes and contribute to an AI-based sentiment analysis initiative.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <div class="when"><span>Feb 2022 to Jul 2026</span><span>Hyderabad · Noida</span></div>
+        <h3>Nucleus Software Exports Limited</h3>
+        <p class="ttl">Senior Test Engineer, FinnOne Neo Collections</p>
+        <p class="sub">Clients: ICICI Bank (2023 to 2026), MB Bank (2022 to 2023)</p>
+        <ul>
+          <li>Executed <strong>10,000+ test cases</strong> and raised <strong>1,400+ defects</strong> across UAT and production.</li>
+          <li>Designed test scenarios from BRDs, FRDs and user stories across the full collections lifecycle.</li>
+          <li>Ran functional, regression, SIT and UAT cycles and worked with business users through UAT sign-off.</li>
+          <li>Managed defects in JIRA from logging and triage to retest and closure; used SQL to validate backend and migrated data.</li>
+          <li>On-site FinnOne Neo Collections implementation and data migration testing for ICICI Bank; core banking implementation testing for MB Bank.</li>
+        </ul>
+        <div class="prog"><span>Intern</span><span>Test Engineer</span><span>Senior Test Engineer</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:40px}
+.pc{border-radius:22px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px;min-height:280px;text-decoration:none;transition:transform .15s}
+.pc:hover{transform:translateY(-3px)}
+.pc.a{background:var(--green);color:#fff}.pc.b{background:var(--lime);color:#10211d}
+.pc small{font-size:14px;opacity:.8}
+.pc h3{font-size:clamp(26px,3vw,34px)}
+.pc p{opacity:.85;max-width:52ch}
+.pc .go{margin-top:auto;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.pc .go svg{transition:transform .15s}.pc:hover .go svg{transform:translate(3px,-3px)}
+@media(max-width:800px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>What I build outside work</h2>
+    <p class="lede">Two live websites I planned and built on my own: the same requirement thinking, applied to my own products.</p>
+    <div class="proj">
+      <a class="pc a" href="https://sevgociti.com/" target="_blank" rel="noopener">
+        <small>My own product</small>
+        <h3>SevGoCiti</h3>
+        <p>A local services marketplace for India that connects customers with nearby service providers. I shaped the concept, the user journeys and the website.</p>
+        <span class="go">Visit sevgociti.com <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
+      </a>
+      <a class="pc b" href="https://msconventschool.com/" target="_blank" rel="noopener">
+        <small>Website project</small>
+        <h3>M.S. Convent Higher Secondary School</h3>
+        <p>The school's website for parents and visitors, organised around academics, facilities, gallery, achievements, events, admissions and contact details.</p>
+        <span class="go">Visit the school website <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--alt)}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px}
+.sk h3{font-size:17px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.sk ul{list-style:none;margin:0;padding:0}.sk li{padding:5px 0;color:var(--mute)}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:48px}
+.edu>div{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,30px);box-shadow:inset 0 0 0 1px var(--line)}
+.edu h3{margin-bottom:12px}
+.edu p{margin-top:12px}.edu p span{display:block;color:var(--mute);font-size:15px}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}.edu{grid-template-columns:1fr}}
+@media(max-width:480px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>Skills and qualifications</h2>
+    <div class="sk">
+      <div><h3>Business analysis</h3><ul><li>Requirement elicitation</li><li>BRD, FRD and functional specs</li><li>User stories and acceptance criteria</li><li>AS-IS and TO-BE process flows</li><li>Gap analysis</li><li>Change request management</li></ul></div>
+      <div><h3>Testing and UAT</h3><ul><li>Test scenarios and test cases</li><li>Functional and regression testing</li><li>SIT and UAT</li><li>Defect lifecycle management</li><li>Data migration testing</li><li>UAT sign-off support</li></ul></div>
+      <div><h3>Lending domain</h3><ul><li>Collections and recovery</li><li>Delinquency and DPD buckets</li><li>Repossession</li><li>Settlement</li><li>Legal recovery</li><li>Loan lifecycle</li></ul></div>
+      <div><h3>Platforms and tools</h3><ul><li>FinnOne Neo Collections</li><li>Indus collections platform</li><li>Pennant LMS</li><li>JIRA and Confluence</li><li>SQL for data validation</li><li>Agile, Scrum, SDLC, STLC</li></ul></div>
+    </div>
+    <div class="edu">
+      <div>
+        <h3>Education</h3>
+        <p><strong>B.Tech, Computer Science and Engineering</strong><span>Dr. A.P.J. Abdul Kalam Technical University, Lucknow · 2019 to 2022</span></p>
+        <p><strong>Diploma, Mechanical Engineering</strong><span>Board of Technical Education, Uttar Pradesh · 2016 to 2018</span></p>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <p><strong>ISTQB Certified Tester</strong></p>
+        <p><strong>AWS Certified Cloud Practitioner</strong></p>
+        <p><strong>Advanced Test Automation (Playwright and Selenium)</strong><span>Course certificate</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:end}
+.contact h2{font-size:clamp(36px,5vw,60px)}
+.contact .lede{color:rgba(255,255,255,.8)}
+.cl{display:grid;gap:10px}
+.row{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(230,245,200,.08);color:#fff;text-decoration:none;flex-wrap:wrap}
+a.row:hover{background:rgba(230,245,200,.14)}
+.row small{display:block;font-size:13px;color:var(--lime)}
+.row span{font-weight:600;overflow-wrap:anywhere}
+.row .btn{margin-left:auto;min-height:40px;padding:0 14px;background:var(--lime);color:var(--green);font-size:14px}
+footer{background:var(--deep);color:rgba(255,255,255,.6);font-size:14px;padding:22px max(5vw,16px);border-top:1px solid rgba(230,245,200,.12)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--lime)}
+@media(max-width:900px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk about your next BA hire</h2>
+      <p class="lede">I'm open to Business Analyst roles in banking, NBFCs and BFSI technology, especially lending and collections. The quickest way to reach me is email.</p>
+    </div>
+    <div class="cl">
+      <div class="row"><div><small>Email</small><span>arnavsingh.s@yahoo.com</span></div><button class="btn" id="copy" type="button">Copy email</button></div>
+      <a class="row" href="tel:+917380557828"><div><small>Phone</small><span>+91 73805 57828</span></div></a>
+      <a class="row" href="https://www.linkedin.com/in/arnav--singh" target="_blank" rel="noopener"><div><small>LinkedIn</small><span>linkedin.com/in/arnav--singh</span></div></a>
+      <a class="row" href="https://arnav-singh-ba.github.io/assets/Arnav-Singh-Resume.pdf" target="_blank" rel="noopener"><div><small>Résumé</small><span>Download PDF</span></div></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Arnav Singh · Business Analyst · Pune, India</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const stages=[
+ {k:"0 DPD",n:"EMI due and bounce",c:"#3fae7a",tag:"Tested",
+  what:"An EMI is presented and bounces. The account is flagged and enters collections, where it's tagged by bucket and allocated for follow-up.",
+  mine:[["t","Tested end-to-end collections flows in FinnOne Neo Collections for ICICI Bank."],["t","Validated backend and migrated account data with SQL during the ICICI implementation."]]},
+ {k:"1 to 30 DPD",n:"Early delinquency",c:"#9bc53d",tag:"Delivered",
+  what:"Soft collections: reminders, calls and promises to pay. The aim is to bring the account back to current before it rolls into the next bucket.",
+  mine:[["d","Write BRDs and change requests for the Indus collections platform and track them through delivery."],["k","Understand how DPD buckets drive strategy, allocation and roll-forward reporting."]]},
+ {k:"31 to 90 DPD",n:"Field collections",c:"#f2b84b",tag:"Delivered",
+  what:"Field agents visit borrowers, record dispositions and collect payments. The mobile app is where that work happens and gets tracked.",
+  mine:[["d","Delivered the collections mobile application upgrade end to end, from requirements to production validation."],["t","Ran functional, regression and UAT cycles on FinnOne Neo Collections across the lifecycle."]]},
+ {k:"90+ DPD",n:"Repossession",c:"#ff8a5c",tag:"Delivered",
+  what:"For a secured loan the asset can be repossessed. Every step, from intimation to seizure, inventory and auction, needs controls and an audit trail.",
+  mine:[["d","Delivered the complete repossession workflow upgrade: requirements, vendor alignment, UAT and release."]]},
+ {k:"Resolution",n:"Settlement",c:"#ff6f59",tag:"Delivered",
+  what:"The borrower and lender agree a one-time settlement. Waivers must follow the approval matrix, and the loan must close correctly in the system.",
+  mine:[["d","Delivered the settlement workflow upgrade end to end."],["d","BRD work on Pennant LMS where collections changes touch the loan management system."]]},
+ {k:"Last resort",n:"Legal recovery",c:"#e04e3a",tag:"Delivered",
+  what:"When other routes fail, recovery moves to legal action through notices, filings and case tracking with external counsel.",
+  mine:[["d","Support legal recovery processes as part of the collections BA scope at Bajaj Auto Credit."],["d","Contribute to an AI-based sentiment analysis initiative for collections."]]}
+];
+const tagName={d:"Delivered",t:"Tested",k:"Domain"};
+const track=document.getElementById("track"),panel=document.getElementById("panel");
+track.innerHTML=stages.map((s,i)=>`<button class="stage" role="tab" id="st${i}" aria-controls="panel" aria-selected="false" style="--c:${s.c}"><small>${s.k}</small><b>${s.n}</b><em>${s.tag}</em></button>`).join("");
+const btns=[...track.querySelectorAll(".stage")];
+function show(i,focus){
+  const s=stages[i];
+  btns.forEach((b,j)=>{b.setAttribute("aria-selected",j===i);b.tabIndex=j===i?0:-1});
+  panel.setAttribute("aria-labelledby","st"+i);
+  panel.innerHTML=`<div class="what"><p class="k">${s.k} · What happens</p><h3>${s.n}</h3><p>${s.what}</p></div><div><p class="k">My work at this stage</p><ul>${s.mine.map(m=>`<li><span class="tag ${m[0]}">${tagName[m[0]]}</span><span>${m[1]}</span></li>`).join("")}</ul></div>`;
+  if(focus){btns[i].focus();btns[i].scrollIntoView({block:"nearest",inline:"nearest"})}
+}
+btns.forEach((b,i)=>{b.addEventListener("click",()=>show(i));b.addEventListener("keydown",e=>{
+  if(e.key==="ArrowRight"){e.preventDefault();show((i+1)%btns.length,true)}
+  if(e.key==="ArrowLeft"){e.preventDefault();show((i-1+btns.length)%btns.length,true)}})});
+show(3);
+/* Living background: accounts drift from current (green) to overdue (coral); the cursor brings them back */
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const C=[hex("#7fd88f"),hex("#c9d36a"),hex("#f2b84b"),hex("#ff6f59")],LIME=hex("#e6f5c8");
+const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const grad=t=>{t=Math.max(0,Math.min(.999,t))*(C.length-1);const i=Math.floor(t);return mix(C[i],C[i+1],t-i)};
+function field(host,dens,tilt){
+  const cv=document.createElement("canvas");cv.className="sky";cv.setAttribute("aria-hidden","true");host.prepend(cv);
+  const ctx=cv.getContext("2d");let W=0,H=0,P=[],rings=[],vis=true,raf=0,last=-1e5,lastRing=0;
+  const m={x:-1e4,y:-1e4,on:false},g={x:0,y:0},R=180,LIFE=2600;
+  const mk=(x,age)=>{const z=Math.random()*.75+.25;return{x,y:Math.random()*H,z,r:(Math.random()*1.5+.8)*z+.4,s:(Math.random()*.3+.12)*z,ph:Math.random()*6.3,age:age??Math.random()*LIFE,h:0}};
+  function size(){const r=host.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+    const n=Math.round(Math.min(W<600?110:240,W*H/dens));P=Array.from({length:n},()=>mk(Math.random()*W));if(still)frame(0)}
+  const rgb=(c,a)=>`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`;
+  function frame(t){
+    ctx.clearRect(0,0,W,H);
+    /* the cursor, or a slow automatic sweep when nobody is pointing */
+    const auto=!m.on&&t-last>3500;
+    if(auto){const vh=Math.min(H,innerHeight);g.x=W*(.45+.3*Math.sin(t*.00023));g.y=vh*(.5+.3*Math.sin(t*.00041+1))}
+    const cx=m.on?m.x:auto?g.x:-1e4,cy=m.on?m.y:auto?g.y:-1e4,act=m.on||auto,pull=m.on?1:.55;
+    if(auto&&t-lastRing>4200){rings.push({x:g.x,y:g.y,r:0});lastRing=t}
+    const px=act?(cx-W/2)*.04:0,py=act?(cy-H/2)*.04:0;
+    for(const q of rings)q.r+=5.5;rings=rings.filter(q=>q.r<Math.max(W,H)*.9);
+    for(const p of P){
+      p.x+=p.s;p.y+=Math.sin(p.x*.004+p.ph+t*.0004)*.3*p.z;p.age+=1;
+      const dx=cx-p.x,dy=cy-p.y,d=Math.hypot(dx,dy)||1;
+      if(act&&d<R){const f=(1-d/R)*pull;p.h=Math.min(1,p.h+.08*f+.01);p.age=Math.max(0,p.age-60*f);
+        p.x+=(dx/d*.8-dy/d*.7)*f*p.z;p.y+=(dy/d*.8+dx/d*.7)*f*p.z;if(d<30){p.x-=dx/d*1.5;p.y-=dy/d*1.5}}
+      for(const q of rings){const e=Math.hypot(p.x-q.x,p.y-q.y);if(Math.abs(e-q.r)<26){p.h=1;p.age=0;p.x+=(p.x-q.x)/(e||1)*2.2*p.z;p.y+=(p.y-q.y)/(e||1)*2.2*p.z}}
+      p.h*=.994;
+      if(p.x>W+14)Object.assign(p,mk(-14));if(p.y<-14)p.y=H+14;if(p.y>H+14)p.y=-14;
+      p.c=mix(grad(p.age/LIFE),LIME,p.h);p.dx=p.x+px*p.z;p.dy=p.y+py*p.z;
+    }
+    ctx.lineCap="round";
+    for(let i=0;i<P.length;i++){const a=P[i];if(a.z<.45)continue;
+      for(let j=i+1;j<P.length;j++){const b=P[j];if(b.z<.45)continue;const dx=a.dx-b.dx,dy=a.dy-b.dy,dd=dx*dx+dy*dy;
+        if(dd<9000){const h=Math.max(a.h,b.h);ctx.strokeStyle=rgb(mix(a.c,b.c,.5),(1-dd/9000)*(.17+.45*h));ctx.lineWidth=.5+h*.8;ctx.beginPath();ctx.moveTo(a.dx,a.dy);ctx.lineTo(b.dx,b.dy);ctx.stroke()}}}
+    if(act)for(const a of P){const d=Math.hypot(cx-a.x,cy-a.y);if(d<R*.85&&a.z>.4){ctx.strokeStyle=`rgba(230,245,200,${.55*(1-d/(R*.85))*pull})`;ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(cx+px,cy+py);ctx.lineTo(a.dx,a.dy);ctx.stroke()}}
+    for(const p of P){const r=p.r+p.h*1.6,al=(.3+.55*p.z)*(.7+.3*p.h);
+      if(p.h>.2||p.age>LIFE*.8){ctx.fillStyle=rgb(p.c,.13*Math.max(p.h,(p.age/LIFE-.8)*3));ctx.beginPath();ctx.arc(p.dx,p.dy,r*4.5,0,6.3);ctx.fill()}
+      ctx.fillStyle=rgb(p.c,al);ctx.beginPath();ctx.arc(p.dx,p.dy,r,0,6.3);ctx.fill()}
+    for(const q of rings){const k=1-q.r/(Math.max(W,H)*.9);ctx.strokeStyle=`rgba(230,245,200,${.4*k})`;ctx.lineWidth=1.6;ctx.beginPath();ctx.arc(q.x+px,q.y+py,q.r,0,6.3);ctx.stroke();
+      ctx.strokeStyle=`rgba(230,245,200,${.12*k})`;ctx.lineWidth=8;ctx.beginPath();ctx.arc(q.x+px,q.y+py,Math.max(0,q.r-10),0,6.3);ctx.stroke()}
+    if(act){const gl=ctx.createRadialGradient(cx+px,cy+py,0,cx+px,cy+py,22);gl.addColorStop(0,`rgba(230,245,200,${.5*pull})`);gl.addColorStop(1,"rgba(230,245,200,0)");ctx.fillStyle=gl;ctx.beginPath();ctx.arc(cx+px,cy+py,22,0,6.3);ctx.fill()}
+  }
+  function loop(t){frame(t);raf=vis&&!document.hidden?requestAnimationFrame(loop):0}
+  const go=()=>{if(!still&&!raf&&vis&&!document.hidden)raf=requestAnimationFrame(loop)};
+  const pos=e=>{const r=host.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top;m.on=e.pointerType!=="touch"||e.type==="pointerdown";last=performance.now();
+    host.style.setProperty("--mx",m.x+"px");host.style.setProperty("--my",m.y+"px");
+    if(tilt){tilt.style.setProperty("--ry",((m.x/W-.5)*8).toFixed(2)+"deg");tilt.style.setProperty("--rx",((.5-m.y/H)*6).toFixed(2)+"deg")}};
+  const off=()=>{m.on=false;last=performance.now();host.style.setProperty("--mx","-999px");if(tilt){tilt.style.setProperty("--ry","0deg");tilt.style.setProperty("--rx","0deg")}};
+  host.addEventListener("pointermove",pos);host.addEventListener("pointerleave",off);host.addEventListener("pointerup",e=>{if(e.pointerType==="touch")setTimeout(off,900)});
+  host.addEventListener("pointerdown",e=>{if(e.target.closest("a,button"))return;pos(e);rings.push({x:m.x,y:m.y,r:0});if(still)frame(0)});
+  new ResizeObserver(size).observe(host);
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;go()}).observe(host);
+  document.addEventListener("visibilitychange",go);
+  size();go();
+}
+field(document.querySelector(".hero"),5200,document.querySelector(".portrait img"));
+field(document.querySelector(".contact"),7000,null);
+const cp=document.getElementById("copy");
+cp.addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText("arnavsingh.s@yahoo.com");cp.textContent="Copied"}
+  catch(e){cp.textContent="Select the address to copy"}
+  setTimeout(()=>cp.textContent="Copy email",2200)});
+}
+</script>
+</body>
+</html>
